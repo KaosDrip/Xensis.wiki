@@ -98,27 +98,27 @@ By default this looks like:
 ```
 This means, the bot will accept ALL friend requests it receives and join EVERY invite from every player that invites it.
 
-To change any of these, make the value "True", or "False":
+* To change any of these, make the value "True", or "False":
 ```json
 "friendaccept": "True",
 ```
-This means it will accept every friend request it receives, as:
+ - This means it will accept every friend request it receives, as:
 
 ```json
 "friendaccept": "False",
 ```
-Would mean it doesn't accept any friend request, unless the person that tries to add it, is in the "FullAccess" list.
+ - Would mean it doesn't accept any friend request, unless the person that tries to add it, is in the "FullAccess" list.
 
-To change "joinoninvite", it's the same thing, make it either "True", or "False":
+* To change "joinoninvite", it's the same thing, make it either "True", or "False":
 ```json
 "joinoninvite": "True",
 ```
-Means it will join every person that that tries to invite it.
+ - Means it will join every person that that tries to invite it.
 
 ```json
 "joinoninvite": "False",
 ```
-Would mean it doesn't join any user's invite UNLESS they are on the "FullAccess" list.
+ - Would mean it doesn't join any user's invite UNLESS they are on the "FullAccess" list.
 
 ***
 ### Admin Password
