@@ -189,6 +189,10 @@
 * **!copy** - Makes the bot copy a player until told to stop.
 > Usage: !copy (party member, stop)
 
+# Admin Commands
+
+* **!admin** - Adds a user to the admin list, which allows them to have access to all commands.
+> Usage: !admin (add, remove, list) (username)
 
 ***
 
@@ -241,7 +245,7 @@
 ***
 
 * **!kick** - Kicks a user in the bot's lobby. (Bot has to be party leader)
-> Usage: !kick Ninja
+> Usage: !kick (Ninja, all)
 
 
 ***
@@ -265,5 +269,54 @@
 ***
 
 * **!invite** - Invites a friend on the bot's friends list. If none, bot invites you.
-> Usage: !invite (Ninja)
+> Usage: !invite (Ninja, all)
 
+
+***
+
+* **!add** - Tries to add a user on Fortnite to the bot's friends list.
+> Usage: !add Ninja
+
+
+***
+
+* **!remove** - Tries to remove a friend on the bot's friends list.
+> Usage: !remove (Ninja, all)
+
+
+***
+
+* **!block** - Blocks a user on the bot's friends list.
+> Usage: !block Ninja
+
+
+***
+
+* **!blocked** - Shows all of the bot's blocked users.
+> Usage: !blocked
+
+
+***
+
+* **!unblock** - Unblocks a user that's currently blocked on the bot's block list.
+> Usage: !unblock Ninja
+
+***
+
+* **!friends** - Shows all of the bot's friends currently added.
+> Usage: !friends
+
+***
+
+* **!members** - Shows all of the users currently in the bot's party.
+> Usage: !members
+
+***
+
+* **!id** - Shows the ID of the inputted username.
+> Usage: !id Ninja
+
+***
+
+* **!user** - Shows the user of a specific user ID.
+> Usage: !user (user ID)
