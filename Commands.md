@@ -308,11 +308,6 @@
 
 ***
 
-* **!members** - Shows all of the users currently in the bot's party.
-> Usage: !members
-
-***
-
 * **!id** - Shows the ID of the inputted username.
 > Usage: !id Ninja
 
