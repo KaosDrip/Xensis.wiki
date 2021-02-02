@@ -132,6 +132,12 @@
 
 ***
 
+* **!invisible** - Puts an invisible skin
+> Usage: !invisible
+
+
+***
+
 * **!new** - Puts on all new skins + emotes during the current update.
 > Usage: !new (skins, emotes)
 
