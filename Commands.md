@@ -214,12 +214,6 @@
 
 ***
 
-* **!avatar** - Changes the bot's avatar icon shown in the friends list.
-> Usage: !avatar Renegade Raider
-
-
-***
-
 * **!say** - Makes the bot say a selected message to the party chat.
 > Usage: !say Hello.
 
