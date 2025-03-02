@@ -1,3 +1,7 @@
+### Not required anymore, new systemopens a new page and you simply need to login and DONE!
+
+
+
 When you start your bot, it may ask you for an authorization code. Here is a FAQ provided by Terbau.
 
 **__What is an authorization code?__**
